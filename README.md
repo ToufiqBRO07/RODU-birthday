@@ -1,4 +1,6 @@
-# For Rodela ♡
+# RODU-birthday
+
+## For Rodela ♡
 
 A small, mobile-first birthday surprise built with plain HTML, CSS, and JavaScript. No build step or installation required.
 
