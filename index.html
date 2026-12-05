@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#ffe8ef">
+  <meta name="description" content="A tiny, glowy birthday universe made just for Rodela.">
+  <title>For Rodela ♡</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,600;0,700;1,600;1,700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <div class="grain" aria-hidden="true"></div>
+  <div class="ambient ambient-one" aria-hidden="true">✿</div>
+  <div class="ambient ambient-two" aria-hidden="true">✧</div>
+  <header class="topbar">
+    <a class="wordmark" href="#home" aria-label="For Rodela, home"><span class="brand-heart">♡</span> a little birthday magic</a>
+    <button class="motion-button" id="motionButton" type="button" aria-label="Enable phone motion effects"><span>✦</span> feel the magic</button>
+  </header>
+
+  <main id="home">
+    <section class="hero section-wrap" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="eyebrow-line"></span> today is all about you <span class="eyebrow-line"></span></p>
+        <h1 id="hero-title">HAPPY<br><em>BIRTHDAY</em><br><span class="name-line">RODU <span class="tiny-star">✧</span></span></h1>
+        <p class="hero-note">To the sweetest soul and the brightest smile — may your day be sprinkled with all the lovely things you deserve.</p>
+        <a class="pill-button" href="#play">A little surprise <span aria-hidden="true">↓</span></a>
+        <div class="wish-note"><span class="wish-sparkle">✦</span><span>made with a whole lot of love<br><b>for you, Rodela ♡</b></span></div>
+      </div>
+      <div class="portrait-side">
+        <div class="orbit orbit-a" aria-hidden="true">♡</div><div class="orbit orbit-b" aria-hidden="true">✿</div>
+        <div class="photo-frame" id="photoFrame">
+          <button class="photo-button" id="photoButton" type="button" aria-label="Tap Rodela's photo for a flower surprise">
+            <img id="portrait" src="Happy%20Birthday%20RODU%20Ice%20Cream%20Celebration.png" alt="Rodela celebrating her birthday with a pink ice cream cone" fetchpriority="high">
+            <span class="photo-hint"><span>✿</span> tap for a flower shower <span>✿</span></span>
+          </button>
+          <span class="frame-sticker sticker-heart" aria-hidden="true">♡</span>
+          <span class="frame-sticker sticker-sparkle" aria-hidden="true">✧</span>
+        </div>
+        <label class="photo-change" for="photoUpload">♡ <span>Make it yours — change photo</span></label>
+        <input id="photoUpload" type="file" accept="image/*" hidden>
+      </div>
+    </section>
+
+    <section class="little-love section-wrap" aria-label="Birthday message">
+      <div class="divider"><span>✿</span></div>
+      <p>Another trip around the sun, and somehow <em>even more wonderful.</em></p>
+      <span class="little-love-caption">keep shining exactly as you are</span>
+    </section>
+
+    <section class="play-section section-wrap" id="play" aria-labelledby="play-title">
+      <div class="section-heading">
+        <p class="eyebrow">a tiny birthday playground</p>
+        <h2 id="play-title">Pick your <em>kind of magic</em></h2>
+        <p>Three little moments, made for your special day.</p>
+      </div>
+      <div class="game-grid">
+        <article class="game-card catch-card">
+          <div class="game-icon">✧</div><p class="game-kicker">01 · a mini game</p>
+          <h3>Catch the wishes</h3>
+          <p class="game-description">Tap the little stars before they float away. Can you catch 8?</p>
+          <div class="catch-stage" id="catchStage" aria-label="Star catching game area">
+            <span class="stage-prompt" id="catchPrompt">Ready when you are ✨</span>
+            <span class="catch-score" id="catchScore">0 / 8</span>
+          </div>
+          <button class="small-button" id="catchStart" type="button">Let’s play <span>→</span></button>
+          <p class="game-status" id="catchStatus" aria-live="polite">Your birthday wishes are waiting!</p>
+        </article>
+        <article class="game-card cake-card">
+          <div class="game-icon">♡</div><p class="game-kicker">02 · make a wish</p>
+          <h3>Blow out the candles</h3>
+          <p class="game-description">Tap every candle, close your eyes, and make a birthday wish.</p>
+          <div class="cake-scene" id="cakeScene" aria-label="A little birthday cake with three candles">
+            <div class="candles"><button class="candle lit" aria-label="Blow out candle 1" type="button"><i></i></button><button class="candle lit" aria-label="Blow out candle 2" type="button"><i></i></button><button class="candle lit" aria-label="Blow out candle 3" type="button"><i></i></button></div>
+            <div class="cake-top"></div><div class="cake-body"><span>♡</span><span>♡</span><span>♡</span></div><div class="cake-plate"></div>
+          </div>
+          <p class="game-status" id="cakeStatus" aria-live="polite">Three wishes, just for you.</p>
+        </article>
+        <article class="game-card fortune-card">
+          <div class="game-icon">✿</div><p class="game-kicker">03 · a little reminder</p>
+          <h3>Your love note</h3>
+          <p class="game-description">A tiny reminder of just how lovely you are.</p>
+          <div class="fortune-paper" id="fortunePaper"><span class="fortune-deco">✿</span><p id="fortuneText">A little note is tucked inside…</p><span class="fortune-deco">♡</span></div>
+          <button class="small-button" id="fortuneButton" type="button">Open your note <span>→</span></button>
+          <p class="game-status" id="fortuneStatus" aria-live="polite">Go on, you deserve it.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="final-note section-wrap">
+      <span class="final-flower" aria-hidden="true">✿</span>
+      <p>May your year be as lovely<br>as <em>you make the world.</em></p>
+      <span class="final-signoff">happy birthday, Rodela <span>♡</span></span>
+    </section>
+  </main>
+  <footer><span>made for Rodela, with love</span><span>♡ &nbsp; ✦ &nbsp; ♡</span></footer>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+</body>
+</html>
